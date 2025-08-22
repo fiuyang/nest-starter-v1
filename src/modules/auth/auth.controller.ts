@@ -9,7 +9,7 @@ import {
 import { AuthService } from './auth.service';
 import { SignInDto, SignInResponseDto } from './dto/sign-in.dto';
 import { LocalAuthGuard } from './guard/local-auth.guard';
-import { ApiBody, ApiOperation, ApiResponse } from '@nestjs/swagger';
+import { ApiBody, ApiOperation } from '@nestjs/swagger';
 import {
     JsonErrorResponse,
     JsonSuccessResponse,
