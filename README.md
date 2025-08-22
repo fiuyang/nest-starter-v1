@@ -58,7 +58,7 @@ npm run start:prod
 
 ---
 
-## 🧩 MikroORM CLI Commands
+## 🧩 TypeORM CLI Commands
 
 ```bash
 # Create a new migration
